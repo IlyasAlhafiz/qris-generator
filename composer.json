@@ -1,0 +1,6 @@
+{
+    "require": {
+        "endroid/qr-code": "^6.0",
+        "midtrans/midtrans-php": "^2.6"
+    }
+}
